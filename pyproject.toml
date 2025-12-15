@@ -1,0 +1,13 @@
+[project]
+name = "auth-http-mcp"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastmcp",
+  "fastapi",
+  "uvicorn",
+  "pyjwt",
+  "bcrypt"
+]
+[project.scripts]
+auth-http-mcp = "auth_http_mcp:main"
